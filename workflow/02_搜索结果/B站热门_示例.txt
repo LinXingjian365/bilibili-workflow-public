@@ -1,0 +1,24 @@
+B站热门示例（验证 bilibili-all-in-one 源码版可运行）
+生成时间：2026-03-30 11:24 Asia/Shanghai
+
+1.
+BV号：BV1RYXQBKEEd
+链接：https://www.bilibili.com/video/BV1RYXQBKEEd
+作者：LexBurner
+时长：5:42
+
+2.
+BV号：BV1yyXmBGEeo
+链接：https://www.bilibili.com/video/BV1yyXmBGEeo
+作者：-维C游乐园-
+时长：4:41
+
+3.
+BV号：BV16iX5BzEor
+链接：https://www.bilibili.com/video/BV16iX5BzEor
+作者：来源返回存在编码显示问题
+时长：5:14
+
+说明：
+- 这是通过 `bilibili-all-in-one` 源码版的 hot_monitor/get_hot 测试返回的示例结果。
+- 终端当前有中文编码显示问题，但链接与 BV 号可正常使用。

@@ -1,0 +1,36 @@
+B站技能接入状态（2026-03-30 11:24 Asia/Shanghai）
+
+目标技能：bilibili-all-in-one
+当前状态：已通过源码方式手动接入 workspace，并完成依赖安装；基础功能已验证可运行
+
+接入位置：
+C:\Users\Administrator\.openclaw\workspace\skills\bilibili-all-in-one
+
+Python 依赖已安装：
+- httpx
+- bilibili-api-python
+- aiohttp
+- beautifulsoup4
+- lxml
+- requests
+- 以及其依赖（yarl, aiosignal, APScheduler 等）
+
+已验证：
+- hot_monitor / get_hot 可正常返回 B站热门视频列表
+- 说明源码版接入已经可用，不必继续卡在 ClawHub rate limit 上
+
+功能认证要求（根据 README）：
+无需认证即可用：
+- 热门/榜单
+- 常规下载
+- 字幕列表/下载
+- 弹幕/播放信息
+- 数据查看
+
+需要 Bilibili cookie：
+- 高清下载（1080p+ / 4K）
+- 投稿发布 / 编辑 / 删除
+
+备注：
+- ClawHub 正规安装流程仍然被 rate limit 干扰，但源码版已经实现实际可用接入
+- 后续可直接基于 workspace 内源码调用 B站 功能，并把结果纳入 A:\OpenClaw_Media\04_B站结果

@@ -1,0 +1,30 @@
+# Secrets / credentials
+secrets/
+credentials.json
+*.secret.json
+*.cookies.json
+.env
+.env.*
+
+# Downloaded media
+workflow/04_已保存视频/**
+workflow/05_字幕/**
+*.mp4
+*.flv
+*.mp3
+*.mkv
+*.srt
+*.ass
+*.vtt
+
+# Logs / temp
+workflow/06_日志/**
+*.log
+*.tmp
+*.cache
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
